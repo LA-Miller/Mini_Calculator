@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Calculator</title>
+</head>
+<body>
+    <script>
+        let number1 = prompt("Enter a number.");
+        let number2 = prompt("Enter a second number.");
+
+        if(!(isNaN(number1, number2))) {
+            number1 = parseInt(number1);
+            number2 = parseInt(number2);
+            let operator = prompt("Enter the operator. Either enter +, -, *, or /.");
+            let output = null;
+
+            switch(operator) {
+                case "+":
+                    output = number1 + number2;
+                    alert(output);
+                    break;
+                case "-":
+                    output = number1 - number1;
+                    alert(output);
+                    break;
+                case "*":
+                    output = number1 * number2;
+                    alert(output);
+                    break;
+                case "/":
+                    output = number1 / number2;
+                    alert(output);
+                    break;
+                default:
+                    alert("Your input was not an operator.")
+                    break;
+            }
+
+        } else {
+            alert("One of your inputs was not a number");
+        }
+          
+    </script>
+    
+</body>
+</html>
